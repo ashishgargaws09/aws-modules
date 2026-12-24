@@ -62,12 +62,6 @@ variable "restrict_public_buckets" {
   default = true
 }
 
-variable "skip_destroy_public_access_block" {
-  description = "Whether to skip deleting the public access block configuration when destroying the bucket."
-  type        = bool
-  default     = false
-}
-
 variable "versioning_status" {
   description = "The bucket versioning state."
   type        = string
